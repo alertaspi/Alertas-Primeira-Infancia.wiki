@@ -4,12 +4,12 @@ Sistema provedores de dados, são aqueles que geram informações sobre cadastro
 
 Essa administração é feita em:
 
-
+![](https://raw.githubusercontent.com/alertaspi/Alertas-Primeira-Infancia/master/p1.png)
 
 Para inserir um novo sistema preencha os campos e clique em salvar
 
 
-p2
+![](https://raw.githubusercontent.com/alertaspi/Alertas-Primeira-Infancia/master/p2.png)
 
 
 Notas:
