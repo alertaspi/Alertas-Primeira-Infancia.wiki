@@ -1,0 +1,1 @@
+Qualificar de um evento (fatos_dados_tipo)
