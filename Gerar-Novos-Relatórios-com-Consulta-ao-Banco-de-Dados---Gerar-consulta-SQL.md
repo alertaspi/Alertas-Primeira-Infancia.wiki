@@ -1,0 +1,1 @@
+Gerar Novos Relatórios com Consulta ao Banco de Dados - Gerar consulta SQL
