@@ -15,8 +15,8 @@ Para inserir um novo evento preencha os campos e clique em salvar
 3. Informar qual o evento/atividade, caso seja dependente de outro evento. (OPCIONAL)
 
 Glossário:
-    * Cidadão: Pessoa Física
-    * Evento: Este termo faz menção a todo tipo de atividade realizada por uma instituição a um cidadão. Considera-se um evento a entrega de algum beneficio, produtos ou serviço.
+  * Cidadão: Pessoa Física
+  * Evento: Este termo faz menção a todo tipo de atividade realizada por uma instituição a um cidadão. Considera-se um evento a entrega de algum beneficio, produtos ou serviço.
 
 Notas:
   * Antes de criar inserir um novo evento é necessário cadastrar um sistema.
