@@ -17,6 +17,8 @@ Escolha qual meio vai utilizar para buscar uma pessoa:
     
 ![](https://github.com/alertaspi/Alertas-Primeira-Infancia/blob/master/ADM_Mostra_Perfil.png)
     
-    2.2.  Mostra os campos de cadastro existentes e faltantes.
+    2.2. Mostra os campos de cadastro existentes e faltantes.
 
 ![](https://github.com/alertaspi/Alertas-Primeira-Infancia/blob/master/ADM_Mostra_Cadastro_Perfil.png)
+
+    2.3. Colunas de buscas.
