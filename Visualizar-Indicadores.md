@@ -1,6 +1,6 @@
 Administração de indicadores, são informação sobre determinados nichos, através dos dados importados para a plataforma gera dashboard de mapeamento de ações.
 
-Essa administração é feita em:
+Essa visualização é feita em:
 
 ![](https://github.com/alertaspi/Alertas-Primeira-Infancia/blob/master/ADM_Indicadores.png)
 
