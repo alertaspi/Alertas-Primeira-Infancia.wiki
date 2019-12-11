@@ -3,11 +3,11 @@ Os import de dados de pessoas e eventos tem um único objetivo: administração 
 Administração dos Alertas, são os cruzamentos de dados de pessoas com evento realizado que geram os fatos de alertas. Os alertas estão disponíveis para a área Educação, Saúde, Social e UBB.
 
 
-Essa administração é feita em:
+Essa vizualização é feita em:
 
 ![](https://github.com/alertaspi/Alertas-Primeira-Infancia/blob/master/ADM_Alertas.png)
 
-Pode selecionar uma das áreas em vermelho. Exemplo: Em saúde tem o alerta: A23 - Gestantes Adolecentes Fora do UBB:
+Pode selecionar uma das áreas em destaque. Exemplo: Em saúde tem o alerta: A23 - Gestantes Adolecentes Fora do UBB:
 
 ![](https://github.com/alertaspi/Alertas-Primeira-Infancia/blob/master/ADM_Alertas_Exemplo.png)
 
