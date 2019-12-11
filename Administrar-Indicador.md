@@ -7,7 +7,6 @@ Essa administração é feita em:
 Pode selecionar um dos indicadores em destaque. Exemplo: Mapa Curumim:
 
 ![](https://github.com/alertaspi/Alertas-Primeira-Infancia/blob/master/ADM_Indicadores_Mapa.png)
-
 ![](https://github.com/alertaspi/Alertas-Primeira-Infancia/blob/master/ADM_Indicadores_Mapa1.png)
 
 Notas:
