@@ -1,8 +1,8 @@
-Para obter qualquer informação de alertas na plataforma é necessário informar qual o evento que o cidadão participou.
+Para obter **qualquer informação de alertas na plataforma é necessário** informar qual o evento que o cidadão participou.
 
-Eventos, são aqueles que são algum beneficio, produtos ou serviço entregue ao cidadão conforme a necessidade, ou seja, toda a ação do cidadão.
+Eventos: É qualquer atividade realizada pelo cidadão que gere um registro importante para os alertas e/ou indicadores, por exemplo, entrada em programas sociais, entrega de benefícios, consumo de serviço publico, medicamentos retirados, consultas, vacinas e etc.
 
-Essa administração é feita em:
+Para administrar os eventos acesse:
 
  ![](https://github.com/alertaspi/Alertas-Primeira-Infancia/blob/master/ADM_Eventos.png)
 
@@ -14,11 +14,11 @@ Para inserir um novo evento preencha os campos e clique em salvar
 2. Informar qual é o identificador do evento, antes do upload para o AlertasPI, no seu sistema de origem. (OPCIONAL)
 3. Informar qual o evento/atividade, caso seja dependente de outro evento. (OPCIONAL)
 
-Glossário:
-  * Cidadão: Pessoa Física
-  * Evento: Este termo faz menção a todo tipo de atividade realizada por uma instituição a um cidadão. Considera-se um evento a entrega de algum beneficio, produtos ou serviço.
 
 Notas:
   * Antes de criar inserir um novo evento é necessário cadastrar um sistema.
   * Todo evento deve fazer parte de um sistema.
 
+Glossário:
+  * Cidadão: Pessoa Física
+  * Evento: Este termo faz menção a todo tipo de atividade realizada por uma instituição para um cidadão. Considera-se um evento a entrega de algum beneficio, produto ou serviço.
