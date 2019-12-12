@@ -1,4 +1,6 @@
-Grupos de usuários, são aqueles que estão inserida na plataforma de acordo com sua hierarquia ou atribuição.
+Grupos de usuários, são utilizados para definir os níveis de acesso dos usuários a plataforma.
+
+É possível criar inúmeros grupos que posteriormente serão utilizados para definir seu acesso aos conteudos da plataforma, tais como indicadores, alertas de risco, busca de pessoas, administração da plataforma, registro de novos usuários, importação de dados, entre outras.
 
 Essa administração é feita em:
 
@@ -15,7 +17,7 @@ Preencha todos os campos e clique em salvar:
 ![](https://github.com/alertaspi/Alertas-Primeira-Infancia/blob/master/ADM_Campos_Grupos.png)
 
 1. Inserir um nome ao grupo de usuário.
-2. Pode disponibilizar telas ao grupo de usuário.
+2. Neste campo é realizada a permissão ao grupo de acesso a telas e/ou elementos que compõem a plataforma.
 
 Notas:
 
