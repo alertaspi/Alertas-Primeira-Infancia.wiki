@@ -18,6 +18,12 @@ Exemplo: Identificação do alerta A23 - Gestantes adolecentes fora do UBB.
 
 5. Criação da Tela: Desenvolver na linguagem de programação do framework adianti as telas de apresentação dos gráficos e da listagem com as pessoas identificadas pela lógica aplicada na verificação do alerta, conforme exemplo, A23 - Gestantes adolecentes fora do UBB.
 
+![](https://github.com/alertaspi/Alertas-Primeira-Infancia/blob/master/ADM_Alertas_Exemplo1.png)
+
+Também disponibiliza a lista de pessoas existente que fazem parte do alerta:
+
+![](https://github.com/alertaspi/Alertas-Primeira-Infancia/blob/master/ADM_Alertas_Exemplo2.png)
+
 Notas:
 
 * Todos os alertas seguem o mesmo padrão.
