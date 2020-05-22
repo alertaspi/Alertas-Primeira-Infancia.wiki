@@ -13,7 +13,7 @@ Específico:
 
 5. Import feito no frontend e inserção nas tabelas X,Y, Z da base temporária.
 
-6. Pentaho recupera os dados da base temporária para realizar o tratamento segundo regra dos scripts com os 5 campos(Nome, CPF, Data de Nascimento, CNS, Nome da Mãe).
+6. Pentaho recupera os dados da base temporária para realizar o tratamento segundo regra dos scripts com os 5 campos(Nome, CPF, Data de Nascimento, CNS, Nome da Mãe, PIS).
 
 7. Dados são apresentados no frontend como: Perfil do Cidadão.
 
