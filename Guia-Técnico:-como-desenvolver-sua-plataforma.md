@@ -132,3 +132,27 @@ Dica: Execute testes por amostragem verificando a tabela pessoas do banco com os
 Previamente o grupo responsável por desenvolver os Indicadores e Alertas deve definir os métodos de cálculo e atividades vinculadas a cada INDICADOR e ALERTA DE RISCO conforme orientação da publicação INDICADORES PRIMEIRA INFÂNCIA.
 
 Neste passo é necessário criar um índice para cada tipo de atividade relacionando ao ID do SISTEMA DE ORIGEM, na tabela EVENTOS, por exemplo:
+
+![Tabela 04](https://drive.google.com/uc?export=view&id=1YFmwES7juWIOpY0wRuTeXptvYIEtOfzw)
+
+## PASSO 8: Extração das atividades 
+
+8.1 Na extração, uma ATIVIDADE é considerado válida quando:
+
+a) Contém um ID DO SISTEMA DE ORIGEM, identificador ÚNICO da pessoa dentro do sistema vinculado a atividade. Este identificador pode ser composto por número ou letras e em alguns casos já evidenciamos números e letras, ou hash. 
+
+Exemplos, No Cadastro Único esse número é o PIS, nos sistemas de IPTU é o código do contribuinte, nos sistema de atenção básico é o código do prontuário, já nos sistemas hospitalares o código do paciente.
+ 
+8.2 A extração dos dados pode ser feita de algumas formas:
+
+b) Através dos relatórios fornecidos pelos sistemas em formato .csv ou .xls.
+
+c) Download de arquivos disponibilizados pelos sistemas por competência (mês e ano de atualização), esse método é comum para bases de dados geridas pelo Governo Federal como Cadastro Único.
+
+d) Coleta direta nos bancos de dados, algo que tecnicamente é simples, mas mal visto pelos desenvolvedores dos sistemas por conta dos riscos de segurança. Nesse caso indicamos que a extração seja feita pelo gestor do sistema.
+
+8.3 Será extraído de cada SISTEMA DE ORIGEM, a maior quantidade possível de dados da ATIVIDADE os tipos IDENTIFICADOR, COMUM E COMPLEMENTAR, conforme tabela a seguir.
+
+Neste momento não importa a forma como os dados serão fornecidos pelo SISTEMAS DE ORIGEM, a estratégia é que os sistemas mantenham seus modelos de dados.
+
+![Tabela 05](https://drive.google.com/uc?export=view&id=1jitB_TVy9HvfZgskb7isPTsV0VacX3hp)
