@@ -115,8 +115,20 @@ Caso prático: Na plataforma Alertas de Risco Primeira que o adota o Pentaho com
 
 ![Figura 02](https://drive.google.com/file/d/1L-YOoD3hHB9u-Y26xVkE9ki3Sd8lolQf/preview)
 
-Caso prático: Na base de cadastros do Governo do Distrito Federal existiam 15milhoes de cadastros, no processamento simples os cadastros foram unificados e reduzidos a 5.7milhoes pessoas únicas, porém com a adoção de Machine Learning e novas regras de comparação descobriu-se que se tratava de 3.8milhoes de pessoas únicas com acuracidade de 92% dos resultados. 
+Caso prático: Na base de cadastros do Governo do Distrito Federal existiam 15 milhões de cadastros, no processamento simples os cadastros foram unificados e reduzidos a 5.7 milhões pessoas únicas, porém com a adoção de Machine Learning e novas regras de comparação descobriu-se que se tratava de 3.8 milhões de pessoas únicas com acuracidade de 92% dos resultados. 
 
 Isso foi alcançado após a inclusão de duas etapas no processo, a primeira antes do processamento da identificação que “ajustava” os nomes digitados de forma incorreta (referência https://brasil.io/dataset/genero-nomes/nomes/ ) e outra no final com a validação dos registros no Cadastro Nacional de Saúde e Receita Federal. Para projetos com menor volume de dados isso pode ser feito ao longo do tempo manualmente pelas próprias equipes nos sistemas de origem.
 
 Caso prático: A implantação do Machine Learning melhora a encontro dos registros, pois trata casos como estes que são comuns, principalmente nos sistemas de saúde. São situações onde 3 campos foram positivos, mas existe campos adicionais com conflitos de informações. No modelo simples preserve o registro mais atual no cadastro com IDP.
+
+![Figura 03](https://drive.google.com/file/d/1JzNYHXqEmHAyyfmVCvCIQ5wl7DjsMUfZ/preview)
+
+Após realizar o tratamento de todos os cadastros passiveis de integração teremos as tabelas SISTEMAS, PESSOAS e PESSOAS_SISTEMAS totalmente preenchidas.
+
+Dica: Execute testes por amostragem verificando a tabela pessoas do banco com os arquivos de importação originais, para assegurar que os scripts e processos estão operando corretamente.
+
+## PASSO 7: Mapear as ATIVIDADES que irão compor os Indicadores e Alertas de Risco
+
+Previamente o grupo responsável por desenvolver os Indicadores e Alertas deve definir os métodos de cálculo e atividades vinculadas a cada INDICADOR e ALERTA DE RISCO conforme orientação da publicação INDICADORES PRIMEIRA INFÂNCIA.
+
+Neste passo é necessário criar um índice para cada tipo de atividade relacionando ao ID do SISTEMA DE ORIGEM, na tabela EVENTOS, por exemplo:
