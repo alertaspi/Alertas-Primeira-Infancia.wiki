@@ -1,25 +1,25 @@
 content
 
-1º PASSO:  Mapear os SISTEMAS DE ORIGEM que possuem cadastros de PESSOAS.
+**1º PASSO:  Mapear os SISTEMAS DE ORIGEM que possuem cadastros de PESSOAS.**
 Realizar levantamento prévio dos sistemas que possuem cadastros de crianças, gestantes e cuidadores, por exemplo:
-•	Cadastro Único;
-•	Sistema de Saúde Municipal;
-•	Nascimentos Maternidade;
-•	Alunos das unidades escolares;
-•	Cadastros de IPTU;
-•	Cadastros de Programas de Atenção a Primeira Infância;
-•	Cadastros de Programas de distribuição de alimentação, 
+* Cadastro Único;
+* Sistema de Saúde Municipal;
+* Nascimentos Maternidade;
+* Alunos das unidades escolares;
+* Cadastros de IPTU;
+* Cadastros de Programas de Atenção a Primeira Infância;
+* Cadastros de Programas de distribuição de alimentação, 
 
-2º PASSO: Extração 
+**2º PASSO: Extração** 
 Realizar a extração dos dados e armazenamento em base temporária da forma como estão.
 2.1 A extração de cadastros de PESSOAS em um SISTEMA DE ORIGEM é considerada válida quando:
-a)	Cada registro possui pelo de 3 a 6 campos que identificam um indivíduo:
-•	Nome da pessoa
-•	Data de nascimento
-•	Nome da mãe
-•	Número CPF
-•	Número CNS
-•	Número PIS
+Cada registro possui pelo de 3 a 6 campos que identificam um indivíduo:
+* Nome da pessoa
+* Data de nascimento
+* Nome da mãe
+* Número CPF
+* Número CNS
+* Número PIS
 
 b)	Contém um ID DO SISTEMA DE ORIGEM, identificador ÚNICO da pessoa dentro do sistema de origem do cadastro
 Este identificador pode ser composto por número ou letras e em alguns casos já evidenciamos números e letras, ou hash.
