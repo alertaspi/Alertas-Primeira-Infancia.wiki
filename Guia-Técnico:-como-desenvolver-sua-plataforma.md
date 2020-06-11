@@ -86,12 +86,11 @@ a) O primeiro deve ser executado a limpeza, para remoção de cadastros de conte
     • NOME DE FRUTAS
     • NOME DE CIDADES
     • APENAS NOME SEM SOBRENOME
-	
 
 Entenda: Essa “sujeira” nasce por duas razões principais:
 
-1)Parte dos colaboradores não imaginam que os campos de preenchimento do cadastro servem para algo no futuro, então digitam qualquer informação para completar os campos obrigatório. Cabe como ação complementar nessa etapa identificar os usuários responsáveis pela inserção dos cadastros que geram essa sujeira. Demonstre com oficinas de análise de dados, que a partir de agora eles são parte importante para o desenvolvimento da primeira infância no município.
+1) Parte dos colaboradores não imaginam que os campos de preenchimento do cadastro servem para algo no futuro, então digitam qualquer informação para completar os campos obrigatório. Cabe como ação complementar nessa etapa identificar os usuários responsáveis pela inserção dos cadastros que geram essa sujeira. Demonstre com oficinas de análise de dados, que a partir de agora eles são parte importante para o desenvolvimento da primeira infância no município.
 
-2) Atendimento a Indígenas e pessoas sem identificação nas unidades de saúde. Neste caso o melhor a fazer é instruir que as unidades de saúde identifiquem todos com apenas um nome, por exemplo SEM IDENTIFICAÇÃO e INDIGENA SEM IDENTIFICAÇÃO, isso facilita a limpeza.
+2) Atendimento a Indígenas e pessoas sem identificação nas unidades de saúde. Neste caso o melhor a fazer é instruir que as unidades de saúde identifiquem todos com apenas um nome, por exemplo SEM IDENTIFICAÇÃO e INDÍGENA SEM IDENTIFICAÇÃO, isso facilita a limpeza.
   
 b) Logo em seguida crie um processo de comparação dos campos de IDENTIFICAÇÃO com uma lógica simples que já será um bom passo inicial, construa as estratégias de Machine Learning, se necessário for, como melhoria.
