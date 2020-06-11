@@ -89,8 +89,34 @@ a) O primeiro deve ser executado a limpeza, para remoção de cadastros de conte
 
 Entenda: Essa “sujeira” nasce por duas razões principais:
 
-1) Parte dos colaboradores não imaginam que os campos de preenchimento do cadastro servem para algo no futuro, então digitam qualquer informação para completar os campos obrigatório. Cabe como ação complementar nessa etapa identificar os usuários responsáveis pela inserção dos cadastros que geram essa sujeira. Demonstre com oficinas de análise de dados, que a partir de agora eles são parte importante para o desenvolvimento da primeira infância no município.
+1. Parte dos colaboradores não imaginam que os campos de preenchimento do cadastro servem para algo no futuro, então digitam qualquer informação para completar os campos obrigatório. Cabe como ação complementar nessa etapa identificar os usuários responsáveis pela inserção dos cadastros que geram essa sujeira. Demonstre com oficinas de análise de dados, que a partir de agora eles são parte importante para o desenvolvimento da primeira infância no município.
 
-2) Atendimento a Indígenas e pessoas sem identificação nas unidades de saúde. Neste caso o melhor a fazer é instruir que as unidades de saúde identifiquem todos com apenas um nome, por exemplo SEM IDENTIFICAÇÃO e INDÍGENA SEM IDENTIFICAÇÃO, isso facilita a limpeza.
+2. Atendimento a Indígenas e pessoas sem identificação nas unidades de saúde. Neste caso o melhor a fazer é instruir que as unidades de saúde identifiquem todos com apenas um nome, por exemplo SEM IDENTIFICAÇÃO e INDÍGENA SEM IDENTIFICAÇÃO, isso facilita a limpeza.
   
 b) Logo em seguida crie um processo de comparação dos campos de IDENTIFICAÇÃO com uma lógica simples que já será um bom passo inicial, construa as estratégias de Machine Learning, se necessário for, como melhoria.
+
+![Tabela 03](https://drive.google.com/file/d/1kBlNHmtPl3PDnb-IJ_J_vrFQo81bvN1t/preview)
+
+Este processo deve gerar 4 gatilhos de acordo com o resultado dos encontros POSITIVOS:
+
+1. Salvar a cadastro importado na tabela de PESSOAS do banco de dados;
+
+2. Quando 2 campos ou menos não tiveram resultado POSITIVO é atribuído um número sequencial chamado IDP (INDICE PRONTURARIO) – Esse ÍNDICE quer dizer que aquele é o cadastro principal do cidadão e dos demais que foram encontrados não receberam IDP, mas serão relacionados a um IDP. 
+
+3. As relações entre IDP e Cadastros da Tabela Pessoas são realizadas em outra tabela que chamamos de Pessoas_Sistemas. Nesta tabela teremos o ID do banco e ID DE ORIGEM SISTEMA e o ID SISTEMA. Essa tabela será utilizada para vincular as pessoas as atividades posteriormente.
+
+4. Se 3 campos ou mais tiveram resultado positivo trata-se da mesma pessoa, quando isso ocorre é adicionado a relação desse cadastro com o IDP do indivíduo, na tabela PESSOAS_SISTEMAS.
+
+Dica: Quando realizar o primeiro processamento, escolha o SISTEMA DE ORIGEM com dados mais confiáveis que possui maior número de cadastros, e compare ele com ele mesmo para iniciar a contagem do IDP.
+
+Caso prático: Na plataforma Alertas de Risco Primeira que o adota o Pentaho como ferramenta, apresentamos abaixo um exemplo do processo completo de importação + identificação de duplicidades.
+
+![Figura 01](https://drive.google.com/file/d/1NUbIFNunqHtaE4HDd3V705WBv2aUg68Q/preview)
+
+![Figura 02](https://drive.google.com/file/d/1L-YOoD3hHB9u-Y26xVkE9ki3Sd8lolQf/preview)
+
+Caso prático: Na base de cadastros do Governo do Distrito Federal existiam 15milhoes de cadastros, no processamento simples os cadastros foram unificados e reduzidos a 5.7milhoes pessoas únicas, porém com a adoção de Machine Learning e novas regras de comparação descobriu-se que se tratava de 3.8milhoes de pessoas únicas com acuracidade de 92% dos resultados. 
+
+Isso foi alcançado após a inclusão de duas etapas no processo, a primeira antes do processamento da identificação que “ajustava” os nomes digitados de forma incorreta (referência https://brasil.io/dataset/genero-nomes/nomes/ ) e outra no final com a validação dos registros no Cadastro Nacional de Saúde e Receita Federal. Para projetos com menor volume de dados isso pode ser feito ao longo do tempo manualmente pelas próprias equipes nos sistemas de origem.
+
+Caso prático: A implantação do Machine Learning melhora a encontro dos registros, pois trata casos como estes que são comuns, principalmente nos sistemas de saúde. São situações onde 3 campos foram positivos, mas existe campos adicionais com conflitos de informações. No modelo simples preserve o registro mais atual no cadastro com IDP.
