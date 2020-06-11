@@ -43,7 +43,7 @@ c) Coleta direta nos bancos de dados, algo que tecnicamente é simples, mas mal 
 
 Neste momento não importa a forma como os dados serão fornecidos pelo SISTEMAS DE ORIGEM, a estratégia é que os sistemas mantenham seu modelo de dados.
 
-![Tabela 01](https://drive.google.com/uc?export=view&id=1JVi0rbEqhpCXrGmSc2t819hRE6l87QTM)
+![Tabela 01](http://urbimatica.com.br/github/Tabela01.png)
 
 
 Ao final converta todos os arquivos em .csv, e crie um índice para os SISTEMAS DE ORIGEM, por exemplo:
@@ -60,7 +60,7 @@ Ao final converta todos os arquivos em .csv, e crie um índice para os SISTEMAS 
 
 Escolha o banco de dados que mais convém ao Desenvolvedor e crie as tabelas abaixo, de acordo com modelo de dados sugerido em https://github.com/alertaspi/Alertas-Primeira-Infancia/wiki/Back-End:-Banco-de-Dados-com-Estrutura-de-Tabelas
 
-![Tabela 02](https://drive.google.com/uc?export=view&id=/1CkuW9ULEPFuepwKy2ATvISgXxGq9bWM9)
+![Tabela 02](http://urbimatica.com.br/github/Tabela02.png)
 
 
 Caso prático: O Município de Boa Vista com aproximadamente 400 mil habitantes utiliza um banco de dados SQL em um Servidor local Servidor de marca DELL, modelo POWER EDGE T-340, contendo um processador Xeon E-2124 de 3.30 Ghz, memória Ram de 16 Gb, dois HD SATA de 01 Tb cada, Fonte redundante, Sistema operacional Windows Server Standard. Já no Distrito Federal com 3 milhões de habitantes utiliza banco NoSQL em nuvem, com 64Gb de Ram e 2Tb de armazenamento. Em ambos os casos a infraestrutura é suficiente comparada a demanda.
@@ -95,7 +95,7 @@ Entenda: Essa “sujeira” nasce por duas razões principais:
   
 b) Logo em seguida crie um processo de comparação dos campos de IDENTIFICAÇÃO com uma lógica simples que já será um bom passo inicial, construa as estratégias de Machine Learning, se necessário for, como melhoria.
 
-![Tabela 03](https://drive.google.com/uc?export=view&id=1kBlNHmtPl3PDnb-IJ_J_vrFQo81bvN1t)
+![Tabela 03](http://urbimatica.com.br/github/Tabela03.png)
 
 Este processo deve gerar 4 gatilhos de acordo com o resultado dos encontros POSITIVOS:
 
@@ -111,9 +111,9 @@ Dica: Quando realizar o primeiro processamento, escolha o SISTEMA DE ORIGEM com 
 
 Caso prático: Na plataforma Alertas de Risco Primeira que o adota o Pentaho como ferramenta, apresentamos abaixo um exemplo do processo completo de importação + identificação de duplicidades.
 
-![Figura 01](https://drive.google.com/uc?export=view&id=1NUbIFNunqHtaE4HDd3V705WBv2aUg68Q)
+![Figura 01](http://urbimatica.com.br/github/Figura01.png)
 
-![Figura 02](https://drive.google.com/uc?export=view&id=1qNtovksuJVbjm6m1ixsi71kutnHPXbnj)
+![Figura 02](http://urbimatica.com.br/github/Figura02.png)
 
 Caso prático: Na base de cadastros do Governo do Distrito Federal existiam 15 milhões de cadastros, no processamento simples os cadastros foram unificados e reduzidos a 5.7 milhões pessoas únicas, porém com a adoção de Machine Learning e novas regras de comparação descobriu-se que se tratava de 3.8 milhões de pessoas únicas com acuracidade de 92% dos resultados. 
 
@@ -121,7 +121,7 @@ Isso foi alcançado após a inclusão de duas etapas no processo, a primeira ant
 
 Caso prático: A implantação do Machine Learning melhora a encontro dos registros, pois trata casos como estes que são comuns, principalmente nos sistemas de saúde. São situações onde 3 campos foram positivos, mas existe campos adicionais com conflitos de informações. No modelo simples preserve o registro mais atual no cadastro com IDP.
 
-![Figura 03](https://drive.google.com/uc?export=view&id=1JzNYHXqEmHAyyfmVCvCIQ5wl7DjsMUfZ)
+![Figura 03](http://urbimatica.com.br/github/Figura03.png)
 
 Após realizar o tratamento de todos os cadastros passiveis de integração teremos as tabelas SISTEMAS, PESSOAS e PESSOAS_SISTEMAS totalmente preenchidas.
 
@@ -133,7 +133,7 @@ Previamente o grupo responsável por desenvolver os Indicadores e Alertas deve d
 
 Neste passo é necessário criar um índice para cada tipo de atividade relacionando ao ID do SISTEMA DE ORIGEM, na tabela EVENTOS, por exemplo:
 
-![Tabela 04](https://drive.google.com/uc?export=view&id=1YFmwES7juWIOpY0wRuTeXptvYIEtOfzw)
+![Tabela 04](http://urbimatica.com.br/github/Tabela04.png)
 
 ## PASSO 8: Extração das atividades 
 
@@ -155,7 +155,7 @@ d) Coleta direta nos bancos de dados, algo que tecnicamente é simples, mas mal 
 
 Neste momento não importa a forma como os dados serão fornecidos pelo SISTEMAS DE ORIGEM, a estratégia é que os sistemas mantenham seus modelos de dados.
 
-![Tabela 05](https://drive.google.com/uc?export=view&id=1jitB_TVy9HvfZgskb7isPTsV0VacX3hp)
+![Tabela 05](http://urbimatica.com.br/github/Tabela05.png)
 
 Ao final converta todos os arquivos em .csv, e identifique com o índice das atividades da tabela de EVENTOS.
 
@@ -225,7 +225,7 @@ No modelo de dados sugerido os alertas podem gerar histórico e status, que por 
 
 Após a construção de toda a estrutura de extração, processamento e identificação dos indicadores e alertas é hora de facilitar o acesso aos resultados para os usuários que atuam em campo.
 
-![Figura 04](https://drive.google.com/uc?export=view&id=1jk_4hfRFvd_LSfkaVGc3cF54-fpOuvhE)
+![Figura 04](http://urbimatica.com.br/github/Figura04.png)
 
 Os resultados podem ser apresentados em três formatos distintos que facilitarão o acesso as informações consolidadas e definição das políticas de acesso.
 
