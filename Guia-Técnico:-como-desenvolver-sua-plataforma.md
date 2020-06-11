@@ -156,3 +156,80 @@ d) Coleta direta nos bancos de dados, algo que tecnicamente é simples, mas mal 
 Neste momento não importa a forma como os dados serão fornecidos pelo SISTEMAS DE ORIGEM, a estratégia é que os sistemas mantenham seus modelos de dados.
 
 ![Tabela 05](https://drive.google.com/uc?export=view&id=1jitB_TVy9HvfZgskb7isPTsV0VacX3hp)
+
+Ao final converta todos os arquivos em .csv, e identifique com o índice das atividades da tabela de EVENTOS.
+
+## 9º PASSO: Padronização dos dados
+
+Neste passo desenvolva os scripts de padronização dos dados também conhecido como “DE PARA”.
+
+Os campos dos dados coletados nos SISTEMAS DE ORIGEM têm um padrão de dados diferente do sugerido para automatização, por exemplo: Data de Nascimento, no modelo referencial deve ser adotado YYYY-MM-DD (ano-mês-dia), já nos sistemas de origem essa dado pode estar como YYYY-MM-DD hh:mm:ss, ou DD-MM-YYYY.
+
+Padrão de dados sugerido: https://github.com/alertaspi/Alertas-Primeira-Infancia/wiki/Modelo-de-Dados-Importa%C3%A7%C3%A3o 
+
+Complete os campos classificados como obrigatórios antes de passar para próximo passo
+
+## 10º PASSO: Importação
+
+Na importação das ATIVIDADES é o momento onde começa a seleção dos dados que serão tratados como INDICADORES, dos que serão ALERTAS DE RISCO.
+
+Um mesmo conjunto de dados pode servir para INDICADORES e ALERTAS DE RISCO, quando isso ocorre, este registro passará por mais de um script, pois um deles analisará o conjunto de dados como insumo na perspectiva de indicador e o outro como alerta de risco.
+
+10.1 Construa o script de importação na plataforma de BI selecionada, ele deve:
+
+    • Receber uma ATIVIDADE de acordo com seu INDICE que determinará quais campos são importantes para cada tipo de atividade;
+    • Alimentar o campo de DATA DA IMPORTAÇÃO;
+    • Registrar cada atividade importada da tabela FATOS_DADOS com seus devidos atributos;
+    • Disparar execução das views dos ALERTAS DE RISCO, apenas para as atividades que possuem relação com ALERTA DE RISCO.
+      
+10.2 Construa as VIEWS dos ALERTAS DE RISCO
+
+Durante a importação das atividades é feita a verificação das pessoas que estão dentro dos parâmetros de classificação como um Alerta de Risco.
+
+Para cada indivíduo identificado dentro de determinado parâmetro é feito um registro nas tabelas PESSOAS_ALERTAS, ALERTA_STATUS e PESSOAS_ALERTAS_ACOES.
+
+**Dica:** Comece por ALERTAS sem relação com frequência, por exemplo, Gestantes inscritas no Bolsa família e depois crie alertas com frequência, como Gestantes inscritas no Bolsa família em atraso com pré-natal. 
+
+Para alguns ALERTAS de frequência será necessário desenvolver tabelas auxiliares, isso ocorre principalmente quando atividades são analisadas com parâmetros pré-definidos como, curva de crescimento da criança, pré-natal, imunização, participação em atividades nos programas de primeira infância.
+
+10.3 Importe os arquivos padronizados utilizando o script de importação de ATIVIDADES.
+
+## 11º PASSO: Consultas indicadores
+
+As consultas para visualização dos indicadores serão construídas utilizando as tabelas PESSOAS e FATO_DADOS para isso o desenvolvedor deverá se atentar a tabela EVENTOS.
+
+Para cada indicador será construída uma consulta, seguindo o método de cálculo definido pela equipe de INDICADORES.
+
+Caso prático: Indicador % de Gestantes Adolescentes
+
+`TABELA FATOS_DADOS: Identificação de todas as atividades com ID da tabela de EVENTOS (Início Gestação) sem registro de ID da tabela de EVENTOS (Encerramento Gestação) exceto ID da tabela de eventos com mais de 42 semanas da data de registro da atividade no SISTEMA DE ORIGEM.`
+
+Com o resultado dessa consulta foi possível identificar todas as GESTAÇÕES EM ABERTO.
+
+A partir deste resultado é feita a consulta da tabela PESSOAS, para quantificar os IDP que possuem menos de 18 anos e 365 dias contados a partir do campo DATA DE NASCIMENTO.
+Neste momento temos o total de gestações em aberto e o total de Gestações em aberto de Adolescentes para realizar o cálculo percentual.
+ 
+## 12º PASSO: Consulta alertas
+
+Diferente dos indicadores que são dependentes uma consulta para gerar resultados, os Alertas de Risco nascem no momento da importação de determinadas atividades, portanto a consulta dos alertas é mais simples.
+
+Todos os alertas identificados estarão na tabela PESSOAS_ALERTAS e os tipos de alertas na tabela ALERTAS_STATUS, assim para listar.
+
+Alertas vinculados a uma pessoa: Na tabela PESSOAS_ALERTAS indique qual IDP deseja visualizar e serão apresentados todos os ID DE ALERTA vinculados a essa pessoa, consulte a tabela ALERTAS_STATUS para apresentador o nome do alerta.
+
+Alertas por tipo e pessoas identificadas: Na tabela PESSOAS_ALERTAS indique qual ID DE ALERTA deseja visualizar se serão apresentados todos os IDP de pessoas que receberam esse alerta, consulte a tabela PESSOAS e aplique filtros por faixa etária, bairro ou outros campos do modelo de dados.
+
+No modelo de dados sugerido os alertas podem gerar histórico e status, que por sua vez se tornam indicadores de monitoramento dos casos de risco. Desta forma é possível monitorar se as pessoas que mais precisam dos serviços de atenção a primeira infância estão sendo atendidas e suas recorrências de alertas.
+
+## INTERFACE PARA OS USUÁRIOS
+
+Após a construção de toda a estrutura de extração, processamento e identificação dos indicadores e alertas é hora de facilitar o acesso aos resultados para os usuários que atuam em campo.
+
+![Figura 04](https://drive.google.com/uc?export=view&id=1jk_4hfRFvd_LSfkaVGc3cF54-fpOuvhE)
+
+Os resultados podem ser apresentados em três formatos distintos que facilitarão o acesso as informações consolidadas e definição das políticas de acesso.
+
+**Perfil do Cidadão:** Dados pessoais do Cidadão e seus registros nos Sistemas externos
+
+**Dashboards:** Telas onde são apresentados os resultados dos indicadores através de representações gráficas
+Alertas: Lista de pessoas identificadas em cada Alerta de Risco
